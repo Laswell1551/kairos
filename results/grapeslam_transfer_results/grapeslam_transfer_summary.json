@@ -1,0 +1,49 @@
+{
+  "protocol": "train: Urban Drone Traffic; evaluation: disjoint GrapeSLAM real-flight mobility; demand: Urban Drone Traffic",
+  "algorithms": {
+    "ppo_none": {
+      "median_delta_greedy": 54.26991819967401,
+      "mean_delta_greedy": 53.607670878996544,
+      "ci95_mean": [
+        40.554953986691004,
+        66.22808700023357
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins_vs_greedy": 10,
+      "n": 10
+    },
+    "ppo_kairos": {
+      "median_delta_greedy": 77.00531438624225,
+      "mean_delta_greedy": 76.5861389283796,
+      "ci95_mean": [
+        68.44576205205361,
+        82.96834760710291
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins_vs_greedy": 10,
+      "n": 10
+    },
+    "vdn": {
+      "median_delta_greedy": 83.32146921783914,
+      "mean_delta_greedy": 81.00858145559434,
+      "ci95_mean": [
+        76.91059052587134,
+        84.4164037898604
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins_vs_greedy": 10,
+      "n": 10
+    }
+  },
+  "kairos_minus_priorfree": {
+    "mean": 22.978468049383046,
+    "median": 22.584172010584005,
+    "ci95_mean": [
+      4.7346540045208165,
+      40.48299673553903
+    ],
+    "wilcoxon_p": 0.01953125,
+    "wins": 9,
+    "n": 10
+  }
+}

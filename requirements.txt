@@ -1,0 +1,9 @@
+# KAIROS — runs entirely on CPU (no GPU required). Tested with Python 3.10+.
+
+numpy>=1.26
+scipy>=1.11        # bootstrap CIs, Wilcoxon, Cliff's delta in the analysis scripts
+pandas>=2.0        # dataset interface (sd_data.py)
+pyarrow>=14.0      # reading the dataset's states/*.parquet via pandas
+openpyxl>=3.1      # downloading and reading GrapeSLAM flight-record spreadsheets
+matplotlib>=3.8    # figures
+torch>=2.2         # training KAIROS and the baselines; the CPU build is sufficient

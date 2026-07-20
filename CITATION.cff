@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and the two source datasets."
+title: "Reproducibility package for decentralized UAV scheduling"
+type: software
+authors:
+  - family-names: "Lin"
+    given-names: "Jiaqi"
+version: "1.0.0-rc1"
+date-released: 2026-07-20
+license: "MIT"
+repository-code: "REPOSITORY_URL_TO_BE_ADDED"
+references:
+  - type: dataset
+    title: "Urban Drone Traffic Dataset"
+    doi: "10.5281/zenodo.20730170"
+  - type: dataset
+    title: "GrapeSLAM UAV flight records"
+    doi: "10.5281/zenodo.14979685"

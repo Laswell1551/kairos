@@ -1,0 +1,49 @@
+% Generated from complete EAAI expansion results; do not edit numeric values by hand.
+\begin{table}[tb]
+\caption{Additional value-learning controls on the main benchmark. Values are paired utility differences relative to the greedy scheduler evaluated on the same held-out scenarios (ten seeds); CI is a bootstrap 95\% interval and $p$ is two-sided paired Wilcoxon. IQL has no centralized training-time value mixer.}\label{tbl:iqlcontrol}
+\centering\small
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Method & Median $\Delta$ & Mean $\Delta$ [95\% CI] & Beat & $p$ \\
+\midrule
+IQL (new) & +30.6 & +34.1 [+24.6, +45.7] & 10/10 & 0.002 \\
+VDN & +36.2 & +35.9 [+27.3, +44.5] & 10/10 & 0.002 \\
+QMIX & -76.6 & -78.1 [-94.6, -61.0] & 0/10 & 0.002 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tb]
+\caption{Robustness of the value-learning controls. Each cell is median paired utility difference versus the condition-specific greedy scheduler (wins/number of paired seeds). The pooled-cross row combines the three held-out conditions (15 pairs); the other rows have five pairs and are descriptive. IQL uses only local action-value functions, whereas VDN and QMIX use centralized value mixers during training.}\label{tbl:iqlrobustness}
+\centering\small
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+Condition & IQL & VDN & QMIX \\
+\midrule
+Wind & +40.0 (4/5) & +35.2 (5/5) & -93.4 (0/5)\\
+Speed & +35.3 (3/5) & +32.0 (5/5) & -96.2 (0/5)\\
+Altitude & +18.0 (5/5) & +21.1 (5/5) & -62.2 (0/5)\\
+\midrule
+Pooled cross & +32.6 (12/15) & +32.0 (15/15) & -84.5 (0/15)\\
+$M=6,N=60$ & +48.4 (5/5) & +54.7 (5/5) & -37.8 (0/5)\\
+$M=18,N=180$ & -3.0 (2/5) & -14.0 (1/5) & -134.1 (0/5)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tb]
+\caption{KM2 component study: paired utility effect of each treatment relative to the no-component cell. The gate-only cell changes action execution without loss reweighting; the weight-only cell reweights realized association changes without an action gate. Values are mean [bootstrap 95\% CI] over ten paired seeds; $p_{\mathrm{Holm}}$ corrects the three comparisons within each scale.}\label{tbl:km2components}
+\centering\small
+\begin{tabular}{@{}l l r r@{}}
+\toprule
+Scale & Treatment & Effect [95\% CI] & $p_{\mathrm{Holm}}$ \\
+\midrule
+$M=12,N=120$ & gate only & -6.2 [-19.1, +6.0] & 0.551 \\
+ & weight only & -18.2 [-38.1, +3.9] & 0.480 \\
+ & gate + weight & -4.4 [-22.8, +13.6] & 0.695 \\
+$M=18,N=180$ & gate only & -9.5 [-17.3, -1.5] & 0.168 \\
+ & weight only & -1.0 [-13.1, +10.9] & 0.922 \\
+ & gate + weight & -50.3 [-66.0, -33.8] & 0.012 \\
+\bottomrule
+\end{tabular}
+\end{table}

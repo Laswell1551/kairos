@@ -1,0 +1,37 @@
+{
+  "protocol": {
+    "hardware": "local CPU; one PyTorch thread",
+    "input": "M=12, N=120",
+    "measurement": "policy forward only; excludes environment, networking and MAC scheduling",
+    "coordination_assumption": "one float32 64-dimensional aggregate broadcast when KM3 is active"
+  },
+  "results": {
+    "ppo_none": {
+      "parameters": 19792,
+      "parameter_bytes_fp32": 79168,
+      "forward_us_per_120_users": 216.87279999999998,
+      "forward_us_p95_across_repeats": 222.55147,
+      "coordination_vector_floats": 0,
+      "coordination_bytes_float32_per_step": 0,
+      "km2_gate": false
+    },
+    "ppo_km3": {
+      "parameters": 19792,
+      "parameter_bytes_fp32": 79168,
+      "forward_us_per_120_users": 255.869,
+      "forward_us_p95_across_repeats": 279.89396,
+      "coordination_vector_floats": 64,
+      "coordination_bytes_float32_per_step": 256,
+      "km2_gate": false
+    },
+    "ppo_kairos": {
+      "parameters": 23705,
+      "parameter_bytes_fp32": 94820,
+      "forward_us_per_120_users": 467.8093,
+      "forward_us_p95_across_repeats": 561.07438,
+      "coordination_vector_floats": 64,
+      "coordination_bytes_float32_per_step": 256,
+      "km2_gate": true
+    }
+  }
+}

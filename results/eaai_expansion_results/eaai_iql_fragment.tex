@@ -1,0 +1,32 @@
+% Generated from complete EAAI expansion results; do not edit numeric values by hand.
+\begin{table}[tb]
+\caption{Additional value-learning controls on the main benchmark. Values are paired utility differences relative to the greedy scheduler evaluated on the same held-out scenarios (ten seeds); CI is a bootstrap 95\% interval and $p$ is two-sided paired Wilcoxon. IQL has no centralized training-time value mixer.}\label{tbl:iqlcontrol}
+\centering\small
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Method & Median $\Delta$ & Mean $\Delta$ [95\% CI] & Beat & $p$ \\
+\midrule
+IQL (new) & +30.6 & +34.1 [+24.6, +45.7] & 10/10 & 0.002 \\
+VDN & +36.2 & +35.9 [+27.3, +44.5] & 10/10 & 0.002 \\
+QMIX & -76.6 & -78.1 [-94.6, -61.0] & 0/10 & 0.002 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tb]
+\caption{Robustness of the value-learning controls. Each cell is median paired utility difference versus the condition-specific greedy scheduler (wins/number of paired seeds). The pooled-cross row combines the three held-out conditions (15 pairs); the other rows have five pairs and are descriptive. IQL uses only local action-value functions, whereas VDN and QMIX use centralized value mixers during training.}\label{tbl:iqlrobustness}
+\centering\small
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+Condition & IQL & VDN & QMIX \\
+\midrule
+Wind & +40.0 (4/5) & +35.2 (5/5) & -93.4 (0/5)\\
+Speed & +35.3 (3/5) & +32.0 (5/5) & -96.2 (0/5)\\
+Altitude & +18.0 (5/5) & +21.1 (5/5) & -62.2 (0/5)\\
+\midrule
+Pooled cross & +32.6 (12/15) & +32.0 (15/15) & -84.5 (0/15)\\
+$M=6,N=60$ & +48.4 (5/5) & +54.7 (5/5) & -37.8 (0/5)\\
+$M=18,N=180$ & -3.0 (2/5) & -14.0 (1/5) & -134.1 (0/5)\\
+\bottomrule
+\end{tabular}
+\end{table}

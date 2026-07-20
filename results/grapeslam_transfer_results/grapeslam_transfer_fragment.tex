@@ -1,0 +1,9 @@
+\begin{table}[tbp]\centering\small
+\caption{Out-of-source mobility transfer. Models train on Urban Drone Traffic and are evaluated with disjoint GrapeSLAM flight telemetry substituted only for UAV mobility; the public Urban Drone Traffic demand field and the modeled channel are retained. Values are paired with the greedy policy on the same held-out environments; CI is a bootstrap 95\% CI for the mean difference.}\label{tbl:grapeslam}
+\begin{tabular}{lrrrr}\toprule
+Method & Median $\Delta$greedy & Mean $\Delta$greedy & 95\% CI & win / 10 \\
+\midrule
+prior-free PPO & +54.3 & +53.6 & [+40.6, +66.2] & 10/10 \\
+KAIROS & +77.0 & +76.6 & [+68.4, +83.0] & 10/10 \\
+VDN & +83.3 & +81.0 & [+76.9, +84.4] & 10/10 \\
+\bottomrule\end{tabular}\end{table}
