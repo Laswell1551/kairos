@@ -5,10 +5,11 @@ type: software
 authors:
   - family-names: "Lin"
     given-names: "Jiaqi"
-version: "1.0.0-rc1"
+version: "1.0.0"
 date-released: 2026-07-20
 license: "MIT"
-repository-code: "REPOSITORY_URL_TO_BE_ADDED"
+repository-code: "https://github.com/Laswell1551/kairos"
+doi: "10.5281/zenodo.21454737"
 references:
   - type: dataset
     title: "Urban Drone Traffic Dataset"

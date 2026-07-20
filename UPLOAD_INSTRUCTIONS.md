@@ -12,12 +12,12 @@ git remote add origin <YOUR_PUBLIC_REPOSITORY_URL>
 git push -u origin main
 ```
 
-Create a tagged release (for example `v1.0.0`), connect the public repository
-to Zenodo or another archival service, and obtain its versioned DOI. Do not add
-the 1.2-GB primary-dataset ZIP or the downloaded external GrapeSLAM files to
-this repository: the scripts retrieve them from their original public records.
+The versioned archival release has been created at
+https://doi.org/10.5281/zenodo.21454737. Do not add the 1.2-GB primary-dataset
+ZIP or the downloaded external GrapeSLAM files to this repository: the scripts
+retrieve them from their original public records.
 
-After the DOI/URL exists, replace the placeholders in:
+The archive DOI and public repository URL have been inserted in:
 
 - `CITATION.cff`
 - `../02_title_page_editor_only/TitlePage.tex`

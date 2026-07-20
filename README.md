@@ -4,7 +4,7 @@ This repository accompanies the manuscript *When Do Structural Priors Improve
 Generalization in Decentralized Unmanned-Aerial-Vehicle Scheduling? A Controlled
 Multi-Condition Evaluation*. It contains the complete implementation, the
 analysis scripts, and the result artifacts used in the reported tables and
-figures.
+figures. The versioned archival release is https://doi.org/10.5281/zenodo.21454737.
 
 ## Scope of the data
 
@@ -65,7 +65,5 @@ the configuration and seed in their filenames. The external transfer and
 deployment-profile scripts were added for the EAAI revision and are included in
 this release candidate.
 
-Before public release, set the repository's citation metadata and create a
-versioned archival release (for example through Zenodo) so that the final DOI
-can be inserted into the title page and manuscript's post-acceptance data
-statement.
+The public release is archived at https://doi.org/10.5281/zenodo.21454737. Cite
+that DOI when referring to this exact version.
